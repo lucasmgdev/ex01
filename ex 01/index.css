@@ -1,0 +1,43 @@
+body {
+    
+    border: 2px  solid white;
+    
+    background-image: url(img/10516.jpg);
+    
+    
+}
+h1 {
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+    font-style: italic;
+    
+}
+p {
+    color: blueviolet;
+    font-size: 25px;
+    
+
+   
+    
+}
+img {
+    height: 150px;
+    width: 150px;
+}
+h2 {
+    color: white;
+    text-shadow: 5px 5px 5px purple;
+    
+
+}
+
+#l {
+    border-radius: 50%;
+    border: 5px solid greenyellow;
+    
+}
+div {
+    text-align: center;
+    
+}
